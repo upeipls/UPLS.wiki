@@ -1,0 +1,40 @@
+# Schema
+## UPLS table
+This is the main table for storing student information. The basic headers are as follows:
+* STUDENT_ID: This is a number assigned to each student by the university.
+* LAST_NAME: The student's last name.
+* FIRST_NAME: The student's first name.
+* EMAIL: The student's email address.
+* STATUS_IN_PROGRAM: This shows whether a student is active in their program.
+* PROGRAM_CODE: This is the code that represents whatever program the student is in.
+* PROGRAM_DESCRIPTION: This is a description to expand upon the program code.
+* DEPARTMENT_NAME: Name of the department in which the student is enrolled. (Ex: Music, English, Physics)
+* FACULTY_NAME: Name of the faculty in which the student is enrolled. (Ex: Arts, Science)
+* CLASS_LEVEL: (Ex: 1st year, 2nd year)
+* CATALOGUE_YEAR: The year in which the student started their program. (Ex: 2018-2019)
+* PROGRAM_MAJOR_1: The student's primary major.
+* LIBRARIAN: The librarian assigned to this student.
+* FROZEN_UPLS_ACCOUNT: Boolean value that represents whether the student has opted out of the personal librarian program.
+* GENERAL_COMMENT: A space for librarians to make notes on each of their students to help prepare for meetings and such.
+* DATE_ADDED_TO_SYSTEM: The date on which the student was added to this database.
+
+More headers may be added by the system over time to add 'categories' containing simple boolean values. (Ex: HONOURS_THESIS, POETRY, MODERNISM, ERGONOMICS)
+
+## INTERACTION_TRACKING table
+This is a simple table for storing information on each librarian's interactions with their students.
+* STUDENT_ID: This is a number assigned to each student by the university.
+* INTERACTION: This is the type of interaction. All values in this column must come from the list of interaction types in the INTERACTIONS_LIST column of the INTERACTIONS table. (Ex: Email, Phone, Meeting)
+* INTERACTION_NOTE: This is a space for the librarian to make notes on the interaction for their own use in preparing for future interactions with the given student.
+
+## PROGRAMS_AND_LIBRARIANS table
+This is essentially a lookup table to programmatically assign librarians to students based on the students' program.
+* PROGRAM: The program at the university. (Ex: 'BA, Major in Economics')
+* LIBRARIAN: The librarian assigned to oversee students in the given program.
+
+## LIBRARIANS table
+This table is just to store a list of currently employed librarians.
+* LIBRARIAN_LIST: Each cell in this column just contains the name of a librarian.
+
+## INTERACTIONS table
+This table is just to store a list of interaction types to be used in the [INTERACTION_TRACKING table](#INTERACTION_TRACKING-table).
+* INTERACTIONS_LIST: Each cell in this column just contains the name of a type of interaction. (Ex: Email, Phone, Meeting)
