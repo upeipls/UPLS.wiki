@@ -1,7 +1,7 @@
 # Preparing a Batch Ingest File
 1. Create a spreadsheet with the correct [schema](#schema), and fill it with all the student information you would like to ingest.
-1. Export the spreadsheet to a .csv file.
-1. Upload that .csv file on the Batch Ingest page.
+1. Export the spreadsheet to a .tsv file.
+1. Upload that .tsv file on the Batch Ingest page.
 
 ## Schema
 The spreadsheet for your batch ingest should have the following headers:
