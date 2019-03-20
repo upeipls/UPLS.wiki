@@ -10,3 +10,6 @@ Then if first time using Google Data Studio, it will pop up a welcome dialog wit
 After opening the page for generating a report. You need to get the data source first. Click the "CREATE NEW DATA SOURCE" at the bottom right. Search for Google Sheets and select it.
 If you are the first time using Google Data Studio to get data from Google sheets, you need to authorize Data Studio to connect to your Google Sheets. Then all spreadsheets for your current Google account will show up.
 Select a spreadsheet and all worksheets will show up. Select the worksheet you want and click the `CONNECT` button at the top right. Then the fields of that worksheet will be listed. Click the `ADD TO REPORT` button at the top right.
+
+# Create Chart
+Use the `Add a chart` button in the menu bar at the top. Select the chart you want and it will then show up in the report. Data selections of the chart can be done on the right when you select the chart in the report.
