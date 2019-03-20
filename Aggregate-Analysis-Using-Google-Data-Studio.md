@@ -1,6 +1,12 @@
 # Foreword
-In order to use data studio, we need a connector to gt our source data. And fortunately google sheets connector is available in data studio.
+In order to use data studio, we need a connector to get our source data. And fortunately Google Sheets connector is available in Google Data Studio. So we only need to import the data from Google Sheets and use them to form a report.
 
 # Create Report
 Open the <a href="https://datastudio.google.com">Google Data Studio</a>.
 Create a new report by clicking the Blank Report at the top left.
+Then if first time using Google Data Studio, it will pop up a welcome dialog with some introductions. Click GET STARTED, accept the terms and finish some questions. Then it will back to the dashboard. Click the Blank Report at the top left again and now it will open the page for generating a report.
+
+# Create New Data Source
+After opening the page for generating a report. You need to get the data source first. Click the "CREATE NEW DATA SOURCE" at the bottom right. Search for Google Sheets and select it.
+If you are the first time using Google Data Studio to get data from Google sheets, you need to authorize Data Studio to connect to your Google Sheets. Then all spreadsheets for your current Google account will show up.
+Select a spreadsheet and all worksheets will show up. Select the worksheet you want and click the `CONNECT` button at the top right. Then the fields of that worksheet will be listed. Click the `ADD TO REPORT` button at the top right.
