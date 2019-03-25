@@ -1,3 +1,4 @@
+[Enter in a batch of student information](https://github.com/upeipls/UPLS/wiki#enter-in-a-batch-of-student-information)
 # Enter in a batch of student information
 1. Click [[https://github.com/adammah/UPLS/blob/master/assets/Add_student_interactiong_button.JPG]]  from Main Page
 
