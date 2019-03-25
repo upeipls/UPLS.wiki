@@ -19,9 +19,8 @@ The spreadsheet for your batch ingest should have the following headers:
 * PROGRAM_MAJOR_1: The student's primary major.
 
 
-# Example TSV File:
-STUDENT_ID    LAST_NAME    FIRST_NAME
-01101    RUSSELL    GRANT
+# Example TSV File
+
 
 ## Notes:
 * The space between each word is a tab
