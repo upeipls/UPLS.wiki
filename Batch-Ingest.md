@@ -17,3 +17,13 @@ The spreadsheet for your batch ingest should have the following headers:
 * CLASS_LEVEL: (Ex: 1st year, 2nd year)
 * CATALOGUE_YEAR: The year in which the student started their program. (Ex: 2018-2019)
 * PROGRAM_MAJOR_1: The student's primary major.
+
+
+#Example TSV File:
+STUDENT_ID    LAST_NAME    FIRST_NAME
+01101    RUSSELL    GRANT
+
+##Notes:
+* The space between each word is a tab
+* Each new row contains the information of 1 student
+* The information may not line up exactly, tabs do not have to be of equal spacing
