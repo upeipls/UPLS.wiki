@@ -1,5 +1,6 @@
 # Enter in a batch of student information
 1. Click [[https://github.com/adammah/UPLS/blob/master/assets/Add_student_interactiong_button.JPG]]  from Main Page
+
 2. Click on [[https://github.com/adammah/UPLS/blob/master/assets/Batch_ingest_button.JPG]]
 3. Click on [[https://github.com/adammah/UPLS/blob/master/assets/choose_file_button.JPG]]
 4. Select the desired .TSV file you wish to upload to the database.
