@@ -1,12 +1,12 @@
 # Table of Contents
-1. [Enter in a batch of student information](https://github.com/upeipls/UPLS/wiki#enter-in-a-batch-of-student-information)
+1. [Ingest a batch of student information](https://github.com/upeipls/UPLS/wiki#ingest-a-batch-of-student-information)
 2. [View a single students information](https://github.com/upeipls/UPLS/wiki#view-a-single-students-information)
 3. [Email a student or group of students](https://github.com/upeipls/UPLS/wiki#email-a-student-or-group-of-students)
 4. [Add an interaction with a student](https://github.com/upeipls/UPLS/wiki#add-an-interaction-with-a-student)
 5. [View an interaction with a student](https://github.com/upeipls/UPLS/wiki#view-an-interaction-with-a-student)
 6. [Edit an interaction with a student](https://github.com/upeipls/UPLS/wiki#edit-an-interaction-with-a-student)
 
-# Enter in a batch of student information
+# Ingest a batch of student information
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
 
 2. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/Batch_ingest_button.JPG]]
