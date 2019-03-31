@@ -26,3 +26,4 @@ The spreadsheet for your batch ingest should have the following headers:
 * The space between each word is a tab
 * Each new row contains the information of 1 student
 * The information may not line up exactly, tabs do not have to be of equal spacing
+* An example of a TSV file can be found [here](https://en.wikipedia.org/wiki/Tab-separated_values)
