@@ -1,7 +1,8 @@
 # Schema
 ## UPLS table
 This is the main table for storing student information. The basic headers are as follows:
-**A** STUDENT_ID: This is a number assigned to each student by the university.
+**A** STUDENT_ID: This is a number assigned to each student by the university.  
+
 **B** LAST_NAME: The student's last name.
 **C** FIRST_NAME: The student's first name.
 **D** EMAIL: The student's email address.
