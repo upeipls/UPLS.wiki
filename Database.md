@@ -1,20 +1,20 @@
 # Schema
 ## UPLS table
 This is the main table for storing student information. The basic headers are as follows:
-* STUDENT_ID: This is a number assigned to each student by the university.
-* LAST_NAME: The student's last name.
-* FIRST_NAME: The student's first name.
-* EMAIL: The student's email address.
-* STATUS_IN_PROGRAM: This shows whether a student is active in their program.
-* PROGRAM_CODE: This is the code that represents whatever program the student is in.
-* PROGRAM_DESCRIPTION: This is a description to expand upon the program code.
-* DEPARTMENT_NAME: Name of the department in which the student is enrolled. (Ex: Music, English, Physics)
-* FACULTY_NAME: Name of the faculty in which the student is enrolled. (Ex: Arts, Science)
-* CLASS_LEVEL: (Ex: 1st year, 2nd year)
-* CATALOGUE_YEAR: The year in which the student started their program. (Ex: 2018-2019)
-* PROGRAM_MAJOR_1: The student's primary major.
-* LIBRARIAN: The librarian assigned to this student.
-* FROZEN_UPLS_ACCOUNT: Boolean value that represents whether the student has opted out of the personal librarian program.
+**A** STUDENT_ID: This is a number assigned to each student by the university.
+**B** LAST_NAME: The student's last name.
+**C** FIRST_NAME: The student's first name.
+**D** EMAIL: The student's email address.
+**E** STATUS_IN_PROGRAM: This shows whether a student is active in their program.
+**F** PROGRAM_CODE: This is the code that represents whatever program the student is in.
+**G** PROGRAM_DESCRIPTION: This is a description to expand upon the program code.
+**H** DEPARTMENT_NAME: Name of the department in which the student is enrolled. (Ex: Music, English, Physics)
+**I** FACULTY_NAME: Name of the faculty in which the student is enrolled. (Ex: Arts, Science)
+**J** CLASS_LEVEL: (Ex: 1st year, 2nd year)
+**K** CATALOGUE_YEAR: The year in which the student started their program. (Ex: 2018-2019)
+**L** PROGRAM_MAJOR_1: The student's primary major.
+**M** LIBRARIAN: The librarian assigned to this student.
+**N** FROZEN_UPLS_ACCOUNT: Boolean value that represents whether the student has opted out of the personal librarian program.
 * GENERAL_COMMENT: A space for librarians to make notes on each of their students to help prepare for meetings and such.
 * DATE_ADDED_TO_SYSTEM: The date on which the student was added to this database.
 
