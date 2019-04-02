@@ -39,25 +39,38 @@ More headers may be added by the system over time to add 'categories' containing
 
 ## INTERACTION_TRACKING table
 This is a simple table for storing information on each librarian's interactions with their students.
-* STUDENT_ID: This is a number assigned to each student by the university.
-* INTERACTION_TYPE: This is the type of interaction. All values in this column must come from the list of interaction types in the INTERACTIONS_LIST column of the INTERACTIONS table. (Ex: Email, Phone, Meeting)
-* INTERACTION_NOTE: This is a space for the librarian to make notes on the interaction for their own use in preparing for future interactions with the given student.
-* INTERACTION_DATE: The date the interaction occurred.
-* LIBRARIAN_INITIATED: Yes, if the librarian initiated the interaction. No, if the student initiated the interaction.
-* FOLLOW_UP: Yes, if the interaction was a follow-up on a previous interaction. Otherwise, no.
-* MINUTES: The length of the interaction in minutes.
-* COMMUNICATION_CHANNEL: ?
-* URL: Relevant links, such as resources recommended by the librarian in the interaction.
+
+**A)** STUDENT_ID: This is a number assigned to each student by the university.
+
+**B)** INTERACTION_TYPE: This is the type of interaction. All values in this column must come from the list of interaction types in the INTERACTIONS_LIST column of the INTERACTIONS table. (Ex: Email, Phone, Meeting)
+
+**C)** INTERACTION_NOTE: This is a space for the librarian to make notes on the interaction for their own use in preparing for future interactions with the given student.
+
+**D)** INTERACTION_DATE: The date the interaction occurred.
+
+**E)** LIBRARIAN_INITIATED: Yes, if the librarian initiated the interaction. No, if the student initiated the interaction.
+
+**F)** FOLLOW_UP: Yes, if the interaction was a follow-up on a previous interaction. Otherwise, no.
+
+**G)** MINUTES: The length of the interaction in minutes.
+
+**H)** COMMUNICATION_CHANNEL: ?
+
+**I)** URL: Relevant links, such as resources recommended by the librarian in the interaction.
 
 ## PROGRAMS_AND_LIBRARIANS table
 This is essentially a lookup table to programmatically assign librarians to students based on the students' program.
-* PROGRAM: The program at the university. (Ex: 'BA, Major in Economics')
-* LIBRARIAN: The librarian assigned to oversee students in the given program.
+
+**A)** PROGRAM: The program at the university. (Ex: 'BA, Major in Economics')
+
+**B)** LIBRARIAN: The librarian assigned to oversee students in the given program.
 
 ## LIBRARIANS table
 This table is just to store a list of currently employed librarians.
-* LIBRARIAN_LIST: Each cell in this column just contains the name of a librarian.
+
+**A)** LIBRARIAN_LIST: Each cell in this column just contains the name of a librarian.
 
 ## INTERACTIONS table
 This table is just to store a list of interaction types to be used in the [INTERACTION_TRACKING table](#INTERACTION_TRACKING-table).
-* INTERACTIONS_LIST: Each cell in this column just contains the name of a type of interaction. (Ex: Email, Phone, Meeting)
+
+**A)** INTERACTIONS_LIST: Each cell in this column just contains the name of a type of interaction. (Ex: Email, Phone, Meeting)
