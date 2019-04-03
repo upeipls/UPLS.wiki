@@ -1,10 +1,15 @@
 # Table of Contents
 1. [Ingest a batch of student information](https://github.com/upeipls/UPLS/wiki#ingest-a-batch-of-student-information)
 2. [View a single students information](https://github.com/upeipls/UPLS/wiki#view-a-single-students-information)
-3. [Email a student or group of students](https://github.com/upeipls/UPLS/wiki#email-a-student-or-group-of-students)
-4. [Add an interaction with a student](https://github.com/upeipls/UPLS/wiki#add-an-interaction-with-a-student)
-5. [View an interaction with a student](https://github.com/upeipls/UPLS/wiki#view-an-interaction-with-a-student)
-6. [Edit an interaction with a student](https://github.com/upeipls/UPLS/wiki#edit-an-interaction-with-a-student)
+3. [Edit a students information](https://github.com/upeipls/UPLS/wiki#Edit-a-students-information)
+4. [Add a students information](https://github.com/upeipls/UPLS/wiki#Add-a-students-information)
+5. [Email a student or group of students](https://github.com/upeipls/UPLS/wiki#email-a-student-or-group-of-students)
+6. [Add an interaction with a student](https://github.com/upeipls/UPLS/wiki#add-an-interaction-with-a-student)
+7. [View an interaction with a student](https://github.com/upeipls/UPLS/wiki#view-an-interaction-with-a-student)
+8. [Edit an interaction with a student](https://github.com/upeipls/UPLS/wiki#edit-an-interaction-with-a-student)
+9. [Add interaction types](https://github.com/upeipls/UPLS/wiki#add-interaction-types)
+10.[Edit communication channels](https://github.com/upeipls/UPLS/wiki#edit-communication-channels)
+11.[Edit student categories](https://github.com/upeipls/UPLS/wiki#edit-student-categories)
 
 # Ingest a batch of student information
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
@@ -31,7 +36,8 @@
 7. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/View%20Student%20Button.JPG]] to view a student's information.
 8. To Return to the main menu: [[https://github.com/upeipls/UPLS/blob/master/assets/return_to_main_button.JPG]]
 9. To edit the current student's information: Click on [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
-
+# Edit a students information
+# Add a students information
 # Email a Student or group of Students
 
 1. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/group_email_button.JPG]] from main menu.
@@ -78,3 +84,7 @@
 5. Click the [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] next to the student's name.
 6. Page reflects to display which ID is selected
 7. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_interaction_button.JPG]]
+
+# Add Interaction Types
+# Add Communication Channels
+# Add student categories
