@@ -8,8 +8,8 @@
 7. [View an interaction with a student](https://github.com/upeipls/UPLS/wiki#view-an-interaction-with-a-student)
 8. [Edit an interaction with a student](https://github.com/upeipls/UPLS/wiki#edit-an-interaction-with-a-student)
 9. [Add interaction types](https://github.com/upeipls/UPLS/wiki#add-interaction-types)
-10.[Edit communication channels](https://github.com/upeipls/UPLS/wiki#edit-communication-channels)
-11.[Edit student categories](https://github.com/upeipls/UPLS/wiki#edit-student-categories)
+10. [Edit communication channels](https://github.com/upeipls/UPLS/wiki#edit-communication-channels)
+11. [Edit student categories](https://github.com/upeipls/UPLS/wiki#edit-student-categories)
 
 # Ingest a batch of student information
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
