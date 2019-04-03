@@ -35,8 +35,40 @@
 7. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/View%20Student%20Button.JPG]] to view a student's information.
 8. To Return to the main menu: [[https://github.com/upeipls/UPLS/blob/master/assets/return_to_main_button.JPG]]
 9. To edit the current student's information: Click on [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
+
 # Edit a students information
-# Add a students information
+1. Select [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_button.JPG]] from the main menu
+2. Enter in one of the 5 text fields                                      
+[[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_criteria.JPG]] 
+3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/search_button.JPG]]
+4. Click [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] next to the student in the search results you wish to edit                                                        
+[[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_search_results.JPG]]
+5. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_med_button.JPG]]
+6. Enter the desired information in the provided fields                                         
+[[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_information_fields.JPG]]
+7. Click [[https://github.com/upeipls/UPLS/blob/master/assets/submit_button.JPG]] to Submit the changes or Cancel.
+8. Dialog box shows that the student's information was correctly updated 
+[[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_information_completed.JPG]]
+
+
+# Add a new student
+
+1. Select [[https://github.com/upeipls/UPLS/blob/master/assets/add_student_button.JPG]] from the main menu
+2. Enter in **ALL** of the text fields provided                                  
+[[https://github.com/upeipls/UPLS/blob/master/assets/add_student_criteria.JPG]] 
+3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/search_button.JPG]]
+4. Click [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] next to the student in the search results you wish to edit                                              
+[[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_search_results.JPG]]
+5. Click [[https://github.com/upeipls/UPLS/blob/master/assets/add_student_button.JPG]]
+6. Enter the desired information in the provided fields                                        
+[[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_information_fields.JPG]] 
+7. Click [[https://github.com/upeipls/UPLS/blob/master/assets/add_student_confirm_button.JPG]] 
+8. Review Add Student page appears                                             
+[[https://github.com/upeipls/UPLS/blob/master/assets/review_add_student.JPG]]
+9. Click [[https://github.com/upeipls/UPLS/blob/master/assets/add_student_submit.JPG]] to add the student to the database
+9. Dialog box shows that the student's information was correctly updated 
+[[https://github.com/upeipls/UPLS/blob/master/assets/add_student_completed.JPG]
+
 # Email a Student or group of Students
 
 1. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/group_email_button.JPG]] from main menu.
