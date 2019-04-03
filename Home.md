@@ -13,7 +13,6 @@
 
 # Ingest a batch of student information
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
-
 2. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/Batch_ingest_button.JPG]]
 3. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/choose_file_button.JPG]]
 4. Select the desired .TSV file you wish to upload to the database.
@@ -86,5 +85,23 @@
 7. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_interaction_button.JPG]]
 
 # Add Interaction Types
+1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
+2. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Edit_interaction_types_button.JPG]]
+3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_%2B.JPG]] at the bottom of the Interaction Types list to add a new interaction type
+4. Add interactions type window appears                    
+[[https://github.com/upeipls/UPLS/blob/master/assets/interaction_add_type.JPG]]  
+5. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_add_button.JPG]] to add the type or [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_cancel_button.JPG]] to cancel
 # Add Communication Channels
+1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
+2. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_comms_channels.JPG]]
+3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_%2B.JPG]] at the bottom of the Communications Types list to add a new communication type
+4. Add interactions type window appears                    
+[[https://github.com/upeipls/UPLS/blob/master/assets/comms_add_type.JPG]]  
+5. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_add_button.JPG]] to add the type or [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_cancel_button.JPG]] to cancel
 # Add student categories
+1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
+2. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_categories.JPG]]
+3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_%2B.JPG]] at the bottom of the Student Category Types list to add a new Student category
+4. Add interactions type window appears                    
+[[https://github.com/upeipls/UPLS/blob/master/assets/student_categories_add_type.JPG]]  
+5. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_add_button.JPG]] to add the type or [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_cancel_button.JPG]] to cancel
