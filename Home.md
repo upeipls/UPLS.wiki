@@ -1,4 +1,5 @@
 # Table of Contents
+
 1. [Ingest a batch of student information](https://github.com/upeipls/UPLS/wiki#ingest-a-batch-of-student-information)
 2. [View a single students information](https://github.com/upeipls/UPLS/wiki#view-a-single-students-information)
 3. [Edit a students information](https://github.com/upeipls/UPLS/wiki#Edit-a-students-information)
@@ -12,6 +13,7 @@
 11. [Edit student categories](https://github.com/upeipls/UPLS/wiki#edit-student-categories)
 
 # Ingest a batch of student information
+
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
 2. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/Batch_ingest_button.JPG]]
 3. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/choose_file_button.JPG]]
@@ -37,6 +39,7 @@
 9. To edit the current student's information: Click on [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
 
 # Edit a students information
+
 1. Select [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_button.JPG]] from the main menu
 2. Enter in one of the 5 text fields                                      
 [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_criteria.JPG]] 
@@ -47,7 +50,7 @@
 6. Enter the desired information in the provided fields                                         
 [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_information_fields.JPG]]
 7. Click [[https://github.com/upeipls/UPLS/blob/master/assets/submit_button.JPG]] to Submit the changes or Cancel.
-8. Dialog box shows that the student's information was correctly updated 
+8. Dialog box shows that the student's information was correctly updated                         
 [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_information_completed.JPG]]
 
 
@@ -66,8 +69,8 @@
 8. Review Add Student page appears                                             
 [[https://github.com/upeipls/UPLS/blob/master/assets/review_add_student.JPG]]
 9. Click [[https://github.com/upeipls/UPLS/blob/master/assets/add_student_submit.JPG]] to add the student to the database
-9. Dialog box shows that the student's information was correctly updated 
-[[https://github.com/upeipls/UPLS/blob/master/assets/add_student_completed.JPG]
+9. Dialog box shows that the student's information was correctly updated                                  
+[[https://github.com/upeipls/UPLS/blob/master/assets/add_student_completed.JPG]]
 
 # Email a Student or group of Students
 
@@ -96,6 +99,7 @@
 9. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/submit_button.JPG]] to add the interaction, or [[cancel]] to return to main page
 
 # View an interaction with a Student:
+
 1. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/view_interaction_button.JPG]] from Main menu
 2. Enter in one of the search fields (First Name, Last Name, Email or Student ID Number).
 3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/search_button.JPG]]
@@ -108,6 +112,7 @@
 10. Click [[back_button]] to navigate back to main menu
 
 # Edit an interaction with a Student:
+
 1. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_interaction_button.JPG]] from Main menu
 2. Enter in one of the seach fields (First Name, Last Name, Email or Student ID Number).
 3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/search_button.JPG]]
@@ -117,6 +122,7 @@
 7. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_interaction_button.JPG]]
 
 # Add Interaction Types
+
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
 2. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Edit_interaction_types_button.JPG]]
 3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_%2B.JPG]] at the bottom of the Interaction Types list to add a new interaction type
@@ -130,7 +136,9 @@
 4. Add interactions type window appears                    
 [[https://github.com/upeipls/UPLS/blob/master/assets/comms_add_type.JPG]]  
 5. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_add_button.JPG]] to add the type or [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_cancel_button.JPG]] to cancel
+
 # Add student categories
+
 1. Click [[https://github.com/upeipls/UPLS/blob/master/assets/Admin_Menu_button.JPG]]  from Main Page
 2. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_categories.JPG]]
 3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/edit_interactions_%2B.JPG]] at the bottom of the Student Category Types list to add a new Student category
