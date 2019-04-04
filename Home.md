@@ -97,7 +97,7 @@
 7. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/Add_student_interactiong_button.JPG]]
 8. Enter in the interaction information into the fields provided  
                            [[https://github.com/upeipls/UPLS/blob/master/assets/interaction_details.JPG]]
-9. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/submit_button.JPG]] to add the interaction, or [[cancel]] to return to main page
+9. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/submit_button.JPG]] to add the interaction
 
 # View an interaction with a Student:
 
@@ -109,7 +109,6 @@
 6. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/view_student_interaction.JPG]]
 7. List of Interactions appear on page
 8. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] to view the details of the interaction
-9. Click [[back_button]] to navigate back to main menu
 
 # Edit an interaction with a Student:
 
