@@ -106,11 +106,10 @@
 3. Click [[https://github.com/upeipls/UPLS/blob/master/assets/search_button.JPG]]
 4. A list of students will appear on the page that match the search criteria
 5. Click the [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] next to the student's name.
-6. Page reflects to display which ID is selected[[]]
-7. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/view_student_interaction.JPG]]
-8. List of Interactions appear on page
-9. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] to view the details of the interaction
-10. Click [[back_button]] to navigate back to main menu
+6. Click on the [[https://github.com/upeipls/UPLS/blob/master/assets/view_student_interaction.JPG]]
+7. List of Interactions appear on page
+8. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] to view the details of the interaction
+9. Click [[back_button]] to navigate back to main menu
 
 # Edit an interaction with a Student:
 
