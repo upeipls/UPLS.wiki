@@ -75,7 +75,8 @@
 # Email a Student or group of Students
 
 1. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/group_email_button.JPG]] from main menu.
-2. Select which criteria to narrow the group of students you'd like to email (hold CTRL to select more than one value from the list)[[https://github.com/upeipls/UPLS/blob/master/assets/email_criteria.JPG]] 
+2. Select which criteria to narrow the group of students you'd like to email (hold CTRL to select more than one value from the list)                                                      
+[[https://github.com/upeipls/UPLS/blob/master/assets/email_criteria.JPG]] 
 3. To further narrow the group of students to email, click [[https://github.com/upeipls/UPLS/blob/master/assets/add_criteria_button.JPG]] 
 4. Click [[https://github.com/upeipls/UPLS/blob/master/assets/continue_button.JPG]]
 5. Enter in the Subject line of the email you'd like to send from your drafts folder [[https://github.com/upeipls/UPLS/blob/master/assets/subject_line.JPG]]
