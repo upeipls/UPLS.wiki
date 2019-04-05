@@ -74,3 +74,6 @@ This table is just to store a list of currently employed librarians.
 This table is just to store a list of interaction types to be used in the [INTERACTION_TRACKING table](#INTERACTION_TRACKING-table).
 
 **A)** INTERACTIONS_LIST: Each cell in this column just contains the name of a type of interaction. (Ex: Email, Phone, Meeting)
+
+## HEADER_VOCAB_TYPE
+This table is used to store the type and vocabulary of every column in UPLS table, including columns that can later be added by users. The first row is the header that is equal to the UPLS header. The second row contains types. If there are values below the second row, that means that head is limited to that listed vocabulary.
