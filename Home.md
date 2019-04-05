@@ -33,7 +33,7 @@
 3. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/search_button.JPG]]
 4. A list of students will appear who match the search criteria.
 5. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/select_button.JPG]] next to the student whose information you wish to view
-6. Search page will tell you what Student ID is you've selected to view.
+6. Search page will tell you what Student ID you've selected to view.
 7. Click on [[https://github.com/upeipls/UPLS/blob/master/assets/View%20Student%20Button.JPG]] to view a student's information.
 8. To Return to the main menu: [[https://github.com/upeipls/UPLS/blob/master/assets/return_to_main_button.JPG]]
 9. To edit the current student's information: Click on [[https://github.com/upeipls/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
